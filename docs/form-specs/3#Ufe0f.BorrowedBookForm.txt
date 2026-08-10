@@ -1,0 +1,74 @@
+3️⃣ BorrowedBookForm
+Tab 1: អត្ថលេខការខ្ចី
+→ TxtBorrowedBookID
+→ @borrowedbook_id INT (PK, IDENTITY)
+
+Tab 2: អត្ថលេខនិស្សិត
+→ TxtStudentID
+→ @student_id INT (FK, NULL)
+
+Tab 3: អត្ថលេខសមាជិក
+→ TxtMemberID
+→ @member_id INT (FK, NULL)
+
+Tab 4: លេខកូដសៀវភៅ
+→ TxtBarcode
+→ @barcode NVARCHAR(50) (FK)
+
+Tab 5: កាលបរិច្ឆេទខ្ចី
+→ DtpBorrowedDate
+→ @borrowed_date DATE
+
+Tab 6: កាលបរិច្ឆេទត្រូវសង
+→ DtpDueDate
+→ @due_date DATE
+
+Tab 7: ចំនួនបន្តខ្ចី
+→ TxtRenewedCount
+→ @renewedcount INT
+
+Tab 8: ថ្ងៃបន្តខ្ចីចុងក្រោយ
+→ DtpLastRenewDate
+→ @lastrenewdate DATE
+
+Tab 9: ស្ថានភាពសង
+→ CmbReturnStatus
+→ @return_status NVARCHAR(20)
+
+→ PBoxCoverBook (Display only)
+
+Buttons:
+BtnSave
+BtnUpdate
+BtnBringData
+BtnRefresh
+BtnDelete
+BtnSearch
+
+BorrowedBooks_DGV
+TxtBorrowedBookID
+DtpBorrowedDate
+DtpDueDate
+TxtBarcode
+TxtStudentID
+TxtMemberID
+TxtRenewedCount
+DtpLastRenewDate
+Status: rdbReturned / rdbNotReturned
+PBoxCoverBook
+
+++ BorrowedBooksReport
+- Select : radioStudent / radioMember
+- CmbStatus : Return / Not Return
+- TxtSearch (I want it to be able to search either barcode "Book.tbl" or title "Book.tbl" or StudentID or MemberID)
+- BorrowedBookReport_DGV 
+- lblRecordCount
+- BtnPrint
+- BtnPDFExport
+- BtnExcelExport
+- BtnSearch
+- BtnReset
+188, 217, 162
+37, 103, 30
+
+

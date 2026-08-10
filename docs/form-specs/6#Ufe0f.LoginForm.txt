@@ -1,0 +1,17 @@
+6️⃣ LoginForm
+Tab 1: ឈ្មោះអ្នកប្រើប្រាស់
+→ TxtUsername
+→ @username NVARCHAR(50) UNIQUE
+
+Tab 2: លេខកូដសម្ងាត់
+→ TxtPasswordHash
+→ @password_hash NVARCHAR(255) NOT NULL
+
+Tab 3: កាលបរិច្ឆេទសង
+→ CmbRole with role: Library Director, Library Manager, Librarian, Assistant Librarian
+→ @role NVARCHAR(50)
+
+Buttons:
+BtnLogin
+
+

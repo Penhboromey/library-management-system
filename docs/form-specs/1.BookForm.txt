@@ -1,0 +1,75 @@
+1️⃣ BookForm
+Database Table: Book
+
+Tab 1: អត្ថលេខសៀវភៅ
+→ TxtBookID
+→ @book_id INT (PK, IDENTITY)
+
+Tab 2: ចំណងជើងសៀវភៅ
+→ TxtBookTitle
+→ @title NVARCHAR(255)
+
+Tab 3: លេខកូដសៀវភៅ
+→ TxtBarcode
+→ @barcode NVARCHAR(50) UNIQUE
+
+Tab 4: លេខកូដ ISBN
+→ TxtISBN
+→ @isbn_code NVARCHAR(20)
+
+Tab 5: បោះពុម្ពលើកទី
+→ TxtEdition
+→ @edition NVARCHAR(50)
+
+Tab 6: ឈ្មោះអ្នកនិពន្ធ
+→ TxtAuthor
+→ @author NVARCHAR(200)
+
+Tab 7: ឈ្មោះអ្នកចូលរួមនិពន្ធ
+→ TxtContributor
+→ @contributor NVARCHAR(200)
+
+Tab 8: ស្ថាប័នបោះពុម្ព
+→ TxtPublisher
+→ @publisher NVARCHAR(200)
+
+Tab 9: ប្រទេសបោះពុម្ព
+→ TxtCountryOfPublication
+→ @countryofpublication NVARCHAR(100)
+
+Tab 10: កាលបរិច្ឆេទបោះពុម្ព
+→ DtpPublicationDate
+→ @publicationdate DATE
+
+Tab 11: សេចក្ដីពិពណ៌នា
+→ TxtDescription
+→ @description NVARCHAR(MAX)
+
+Tab 12: លេខទូសៀវភៅ
+→ TxtBookcase
+→ @bookcase NVARCHAR(50)
+
+Tab 13: លេខធ្នើសៀវភៅ
+→ TxtShelf
+→ @shelf NVARCHAR(50)
+
+Tab 14: ចំនួនសៀវភៅសរុប
+→ TxtTotalQuantity
+→ @totalqty INT
+
+Tab 15: ចំនួនសៀវភៅនៅសល់
+→ TxtAvailableQuantity
+→ @availableqty INT
+
+→ PBoxCoverBook
+→ @coverbook VARBINARY(MAX)
+
+AddBooks_DGV
+
+Buttons:
+BtnInsert
+BtnUpdate
+BtnImport
+BtnRefresh
+BtnDelete
+BtnSearch

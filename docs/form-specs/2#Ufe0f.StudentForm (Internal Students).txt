@@ -1,0 +1,105 @@
+2️⃣ StudentForm (Internal Students)
+Tab 1: អត្ថលេខនិស្សិត
+→ TxtStudentID
+→ @student_id INT (PK, IDENTITY)
+
+Tab 2: ឈ្មោះជាខ្មែរ
+→ TxtKhmerName
+→ @khname NVARCHAR(100)
+
+Tab 3: ឈ្មោះជាឡាតាំង
+→ TxtEnglishName
+→ @engname NVARCHAR(100)
+
+Gender
+→ radioMale / radioFemale
+→ @gender BIT
+
+Tab 4: ថ្ងៃខែឆ្នាំកំណើត
+→ DtpDOB
+→ @dob DATE
+
+Tab 5: ទីកន្លែងកំណើត
+→ TxtPOB
+→ @pob NVARCHAR(200)
+
+Tab 6: អាសយដ្ឋាន
+→ TxtAddress
+→ @address NVARCHAR(255)
+
+Tab 7: កម្មវិធីសិក្សា
+→ CmbProgram
+→ @program NVARCHAR(100)
+
+Tab 8: មហាវិទ្យាល័យ
+→ CmbFaculty
+→ @faculty NVARCHAR(100)
+
+Tab 9: មុខជំនាញ
+→ CmbMajor
+→ @major NVARCHAR(100)
+
+Tab 10: ឆ្នាំសិក្សា
+→ TxtAcademicYear
+→ @academicyear NVARCHAR(20)
+
+Tab 11: ជំនាន់សិក្សា
+→ TxtBatch
+→ @batch INT
+
+Tab 12: ឆ្នាំទី
+→ CmbStudyYear
+→ @yearofstudy INT
+
+Tab 13: វេនសិក្សា
+→ CmbShift
+→ @shift NVARCHAR(50)
+
+Tab 14: បន្ទប់សិក្សា
+→ TxtRoom
+→ @room NVARCHAR(50)
+
+Tab 15: លេខទូរស័ព្ទ
+→ TxtPhonenumber
+→ @phonenumber NVARCHAR(20)
+
+Tab 16: អ៊ីម៉ែល
+→ TxtEmail
+→ @email NVARCHAR(100) UNIQUE
+
+Tab 17: លេខអត្តសញ្ញាណបណ្ណ
+→ TxtNationalID
+→ @national_id NVARCHAR(50)
+
+→ PBoxStudentPhoto
+→ @studentphoto VARBINARY(MAX)
+
+Buttons:
+BtnSave
+BtnUpdate
+BtnImport
+BtnRefresh
+BtnDelete
+BtnSearch
+
+TxtStudentID
+TxtNationalID
+TxtKhmerName
+TxtEnglishName
+DtpDOB
+Gender: radioMale / radioFemale
+TxtPOB
+TxtAddress
+CmbProgram
+TxtBatch
+CmbFaculty
+CmbStudyYear
+CmbMajor
+TxtRoom
+TxtPhonenumber
+TxtEmail
+PBoxStudentPhoto
+Students_DGV
+
+188, 217, 162
+37, 103, 30

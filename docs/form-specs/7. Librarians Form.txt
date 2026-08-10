@@ -1,0 +1,109 @@
+7. Librarians Form 
+Tab 1: អត្ថលេខបណ្ណារក្ស
+→ TxtLibrarianID
+→ @librarian_id INT (PK, IDENTITY)
+
+Tab 2: ឈ្មោះជាខ្មែរ
+→ TxtKhmerName
+→ @khname NVARCHAR(100)
+
+Tab 3: ឈ្មោះជាឡាតាំង
+→ TxtEnglishName
+→ @engname NVARCHAR(100)
+
+Gender
+→ radioMale / radioFemale
+→ @gender BIT
+
+Tab 4: ថ្ងៃខែឆ្នាំកំណើត
+→ DtpDOB
+→ @dob DATE
+
+Tab 5: ទីកន្លែងកំណើត
+→ TxtPOB
+→ @pob NVARCHAR(200)
+
+Tab 6: អាសយដ្ឋាន
+→ TxtAddress
+→ @address NVARCHAR(255)
+
+Tab 7: អត្តសញ្ញាណបណ្ណ
+→ TxtNationalID
+→ @national_id NVARCHAR(50)
+
+Tab 8: តួនាទី
+→ CmbPosition
+→ @position NVARCHAR(100)
+
+Tab 9: ស្ថាប័ន
+→ TxtDepartment
+→ @department NVARCHAR(200)
+
+Tab 10: ថ្ងៃចាប់ផ្តើមការងារ
+→ DtpStartedDate
+→ @starteddate DATE
+
+Tab 11: ថ្ងៃផុតកំណត់ការងារ
+→ DtpEndedDate
+→ @endeddate DATE
+
+Tab 12: មូលហេតុ
+→ TxtReason
+→ @reason DECIMAL(10,2)
+
+Tab 13: កម្រិតសិក្សា
+→ TxtDegree
+→ @degree DECIMAL(10,2)
+
+Tab 14: មុខជំនាញឯកទេស
+→ TxtSpecialization
+→ @specialization NVARCHAR(50)
+
+Tab 15: បទពិសោធន៍
+→ TxtExperience
+→ @experience VARCHAR(20)
+
+Tab 16: លេខទូរស័ព្ទ
+→ TxtPhonenumber
+→ @phonenumber NVARCHAR(20)
+
+Tab 17: អ៊ីម៉ែល
+→ TxtEmail
+→ @email NVARCHAR(100) UNIQUE
+
+→ PBoxLibrarianPhoto
+→ @photo VARBINARY(MAX)
+
+Buttons:
+BtnSave
+BtnUpdate
+BtnImport
+BtnClear
+BtnDelete
+BtnSearch
+
+PBoxLibrarianPhoto
+TxtLibrarianID
+TxtNationalID
+TxtKhmerName
+TxtEnglishName
+DtpDOB
+Gender: radioMale / radioFemale
+TxtPOB
+TxtAddress
+CmbPosition
+TxtDepartment
+CmbDegree
+TxtSpecialization
+TxtExperience
+DtpStartedDate
+DtpEndedDate
+TxtReason
+TxtPhonenumber
+TxtEmail
+Librarians_DGV
+
+
+Dashboard_AB
+Dashboard_BB
+Dashboard_RB

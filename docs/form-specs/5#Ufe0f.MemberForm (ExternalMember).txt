@@ -1,0 +1,106 @@
+5️⃣ MemberForm (ExternalMember)
+Tab 1: អត្ថលេខសមាជិក
+→ TxtMemberID
+→ @member_id INT (PK, IDENTITY)
+
+Tab 2: ឈ្មោះជាខ្មែរ
+→ TxtKhmerName
+→ @khname NVARCHAR(100)
+
+Tab 3: ឈ្មោះជាឡាតាំង
+→ TxtEnglishName
+→ @engname NVARCHAR(100)
+
+Gender
+→ radioMale / radioFemale
+→ @gender BIT
+
+Tab 4: ថ្ងៃខែឆ្នាំកំណើត
+→ DtpDOB
+→ @dob DATE
+
+Tab 5: ទីកន្លែងកំណើត
+→ TxtPOB
+→ @pob NVARCHAR(200)
+
+Tab 6: អាសយដ្ឋាន
+→ TxtAddress
+→ @address NVARCHAR(255)
+
+Tab 7: អត្តសញ្ញាណបណ្ណ
+→ TxtNationalID
+→ @national_id NVARCHAR(50)
+
+Tab 8: មុខរបរ
+→ TxtOccupation
+→ @occupation NVARCHAR(255)
+
+Tab 9: ស្ថាប័ន
+→ TxtOrganization
+→ @organization NVARCHAR(200)
+
+Tab 10: ថ្ងៃចាប់ផ្តើម
+→ DtpStartedDate
+→ @starteddate DATE
+
+Tab 11: ថ្ងៃផុតកំណត់
+→ DtpEndedDate
+→ @endeddate DATE
+
+Tab 12: តម្លៃកាត
+→ TxtMemberFee
+→ @memberfee DECIMAL(10,2)
+
+Tab 13: ប្រភេទសមាជិក
+→ TxtMembershipType
+→ @membershiptype NVARCHAR(50)
+
+Tab 14: ស្ថានភាព
+→ CmbStatus
+→ @status BIT
+
+Tab 15: ថ្ងៃបង្កើត
+→ DtpCreatedDate
+→ @createddate DATETIME
+
+Tab 16: លេខទូរស័ព្ទ
+→ TxtPhonenumber
+→ @phonenumber NVARCHAR(20)
+
+Tab 17: អ៊ីម៉ែល
+→ TxtEmail
+→ @email NVARCHAR(100) UNIQUE
+
+→ PBoxMemberPhoto
+→ @photo VARBINARY(MAX)
+
+Buttons:
+BtnSave
+BtnUpdate
+BtnImport
+BtnRefresh
+BtnDelete
+BtnSearch
+BtnPDFUpload
+BtnPDFView
+
+PBoxMemberPhoto
+TxtMemberID
+TxtNationalID
+TxtKhmerName
+TxtEnglishName
+DtpDOB
+TxtPOB
+Gender: radioMale / radioFemale
+TxtOccupation
+TxtOrganization
+DtpStartedDate
+DtpEndedDate
+TxtMemberFee
+CmbStatus : Active / Inactive
+CmbMembershipType : External Students / External Staffs / AGA Alumni / Foreiger users
+DtpCreatedDate
+TxtPhonenumber
+TxtEmail
+Members_DGV
+

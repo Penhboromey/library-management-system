@@ -1,0 +1,38 @@
+4️⃣ ReturnedBookForm
+Tab 1: អត្ថលេខការសង
+→ TxtReturnedBookID
+→ @returnedbook_id INT (PK, IDENTITY)
+
+Tab 2: អត្ថលេខការខ្ចី
+→ TxtBorrowedBookID
+→ @borrowedbook_id INT (FK)
+
+Tab 3: កាលបរិច្ឆេទសង
+→ DtpReturnedDate
+→ @returned_date DATE
+
+Tab 4: ចំនួនថ្ងៃយឺត
+→ TxtLateDay
+→ @latedday INT
+
+Tab 5: ប្រាក់ពិន័យ
+→ TxtFineAmount
+→ @fineamount DECIMAL(10,2)
+
+→ PBoxCoverBook (Display only)
+
+Buttons:
+BtnInsert
+BtnUpdate
+BtnBringData
+BtnRefresh
+BtnDelete
+BtnSearch
+
+TxtReturnedBookID
+TxtBorrowedBookID
+DtpBorrowedDate
+PBoxCoverBook
+TxtLateDay
+TxtFineAmount
+ReturnedBooks_DGV
